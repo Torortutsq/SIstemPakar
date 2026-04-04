@@ -10,7 +10,7 @@ use App\Http\Controllers\Auth\LoginController;
 use App\Http\Controllers\Auth\RegisterController;
 
 Route::get('/', function () {
-    return view('user.dashboard');
+    return view('home');
 })->name('home');
 
 Route::get('/login', [LoginController::class, 'show'])->name('login');

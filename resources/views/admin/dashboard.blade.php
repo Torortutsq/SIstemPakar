@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('topbar-actions')
-    <a href="{{ route('home') }}" class="btn btn-outline">Dashboard User</a>
+    <a href="{{ route('user.dashboard') }}" class="btn btn-outline">Dashboard User</a>
 
     <form action="{{ route('logout') }}" method="POST" class="inline-form">
         @csrf
